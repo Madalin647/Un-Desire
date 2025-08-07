@@ -1,0 +1,28 @@
+<div id="food-photos">
+        <img src="images/smoked-salmon-blini.webp">
+        <img src="images/burger.avif">
+        <img src="images/lobster-bisque.webp">
+        <img src="images/foie-gras-terrine.webp">
+        <img src="images/beef-carpaccio.avif">
+        <img src="images/duck-rillettes.webp">
+        <img src="images/coq-au-vin.webp">
+        <img src="images/risotto-alla-milanese.webp">
+        <img src="images/truffle-tagliatelle.webp">
+        <img src="images/duck-lorange.webp">
+        <img src="images/ratatouille.webp">
+        <img src="images/lamb-rack.webp">
+        <img src="images/creme-brulee.avif">
+        <img src="images/tarte-tartin.webp">
+        <img src="images/chocolate-fondant.webp">
+        <img src="images/macarons.avif">
+        <img src="images/baba-au-rhum.webp">
+        <img src="images/strawberry-mille-feuille.webp">
+    </div>
+    <div id="drinks">
+        <img src="images/virgin-hugo.webp">
+        <img src="images/lemonade.avif">
+        <img src="images/espresso-martini.webp">
+        <img src="images/kir-royale.webp">
+        <img src="images/barolo-wine.avif">
+        <img src="images/chateau-margaux.avif">
+    </div>

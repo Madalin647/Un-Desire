@@ -1,0 +1,471 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #0d0d0d;
+    color: #ededed;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body::-webkit-scrollbar {
+    width: 0;
+}
+
+#copyrights {
+    font-size: 20px;
+    text-align: center;
+    opacity: 0.7;
+}
+
+footer {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    border-top: 5px solid #171717;
+}
+
+.hr {
+    margin-bottom: 0px;
+    box-shadow: 0px 10px 10px #000000;
+}
+
+.background-image {
+    background-image: url(../images/background-img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 70px;
+
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: #0d0d0d68;
+    backdrop-filter: blur(8px);
+    padding: 12px;
+    display: flex;
+    box-shadow: 0px 20px 60px #0d0d0d;
+}
+
+.nav-content {
+    display: flex;
+}
+
+.nav-diferencial {
+    width: 300px;
+    min-width: 0;
+    max-width: 300px;
+}
+
+.moto {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    font-weight: 550;
+    padding-left: 15px;
+    display: inline-block;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    min-width: 285px;
+    text-align: center;
+    position: relative;
+    top: 5px;
+}
+
+.moto span {
+    color: #ffbf00;
+}
+
+.nav-search {
+    position: relative;
+    left: 100px;
+    top: 2px;
+    height: 40px;
+    width: 500px;
+    border-radius: 20px;
+    border-style: none;
+    background-color: #c92a2a;
+    box-shadow: 0px 0px 17px#c92a2ac2;
+    color: #f5f2eb;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 550;
+    font-size: large;
+    transition: box-shadow 0.2s;
+    border: 3px solid #c92a2a,
+        border;
+
+}
+
+.nav-search:hover {
+    box-shadow: 0px 0px 20px #fa1111d8;
+    border-color: #c92a2abd;
+}
+
+.nav-search:focus {
+    border: none;
+    border-style: none;
+    outline: none;
+    box-shadow: 0px 0px 19px#ffbf00;
+}
+
+.nav-search::placeholder {
+    color: #f5f2eb;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 550;
+    text-align: center;
+    font-size: large;
+}
+
+.nav-button-1,
+.nav-button-2,
+.nav-button-3 {
+
+    background-color: #f5f2eb;
+    border-style: none;
+    border: 1px solid #f5f2eb;
+    height: 50px;
+    width: 50px;
+    display: inline-block;
+    margin-right: 20px;
+    border-radius: 50%;
+    transition: box-shadow 0.2s;
+
+}
+
+.nav-button-1:hover,
+.nav-button-2:hover,
+.nav-button-3:hover {
+    box-shadow: 0px 0px 16px #ffbf00de;
+}
+
+.nav-button-1:active,
+.nav-button-2:active,
+.nav-button-3:active {
+    box-shadow: 0px 0px 20px #ffbf00;
+    background-color: #ffbf00;
+}
+
+
+.nav-img-1 {
+    width: 48px;
+    position: relative;
+    right: 6px;
+    bottom: 1px;
+}
+
+.nav-img-2 {
+    width: 58px;
+    position: relative;
+    right: 11px;
+    bottom: 6px;
+}
+
+.nav-img-3 {
+    width: 48px;
+    position: relative;
+    right: 6px;
+    bottom: 1px;
+}
+
+.locations {
+    color: #c92a2a;
+    font-size: large;
+    max-width: 400px;
+    text-align: center;
+    padding-left: 35%;
+    margin-top: 0;
+}
+
+
+.food-type {
+    font-size: 40px;
+    padding-left: 60px;
+    margin-bottom: 20px;
+}
+
+.product-grid-food {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 100px;
+    padding-left: 20px;
+}
+
+.product-grid-food::-webkit-scrollbar {
+    width: 0;
+}
+
+.product-grid-drinks {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 90px;
+    padding-left: 20px;
+}
+
+.product-grid-drinks::-webkit-scrollbar {
+    width: 0;
+}
+
+
+
+.product {
+    display: inline-block;
+    width: 500px;
+    height: 350px;
+    background: linear-gradient(60deg, #ab2525, #ff0000);
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    font-weight: 550;
+    font-size: 24px;
+    box-shadow: 0px 0px 10px #c92a2a;
+    margin-right: 60px;
+    margin-top: 40px;
+}
+
+.drinks {
+    display: inline-block;
+    width: 340px;
+    height: 525px;
+    background: linear-gradient(60deg, #ab2525, #ff0000);
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    font-weight: 550;
+    font-size: 24px;
+    box-shadow: 0px 0px 10px #c92a2a;
+    margin-right: 60px;
+    margin-top: 40px;
+}
+
+
+.ssb-aperitives {
+    margin-left: 84px;
+}
+
+.bb-aperitives {
+    margin-left: 130px;
+}
+
+.lb-aperitives {
+    margin-left: 120px;
+}
+
+.fg-aperitives {
+    margin-left: 148px;
+}
+
+.bc-aperitives {
+    margin-left: 120px
+}
+
+.dr-aperitives {
+    margin-left: 130px;
+}
+
+.cav-main {
+    margin-left: 140px;
+}
+
+.ram-main {
+    margin-left: 80px;
+}
+
+.tt-main {
+    margin-left: 100px;
+}
+
+.dl-main {
+    margin-left: 110px;
+}
+
+.r-main {
+    margin-left: 140px;
+}
+
+.rol-main {
+    margin-left: 120px;
+}
+
+.cb-desserts {
+    margin-left: 130px;
+}
+
+.tt-desserts {
+    margin-left: 140px;
+}
+
+.cf-desserts {
+    margin-left: 90px;
+}
+
+.m-desserts {
+    margin-left: 144px;
+}
+
+.bar-desserts {
+    margin-left: 120px;
+}
+
+.smf-desserts {
+    margin-left: 70px;
+}
+
+.vh-drinks {
+    margin-left: 40px;
+}
+
+.l-drinks {
+    margin-left: 50px;
+}
+
+.em-drinks {
+    margin-left: 20px;
+}
+
+.kr-drinks {
+    margin-left: 50px;
+}
+
+.bw-drinks {
+    margin-left: 40px;
+}
+
+.cm-drinks {
+    margin-left: 20px;
+}
+
+.cost {
+    color: #ededed;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.food-info {
+    height: 40px;
+    width: 40px;
+    outline: none;
+    border: none;
+    background-color: #f5f2eb;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 750;
+    transition: box-shadow 0.2s,
+        color;
+}
+
+.food-info:hover {
+    box-shadow: 0px 0px 10px #ffbf00;
+}
+
+.food-info:active {
+    box-shadow: 0px 0px 16px #ffbf00;
+    color: #ffbf00;
+}
+
+.add-button {
+    background-color: #f5f2eb;
+    width: 140px;
+    height: 40px;
+    margin-left: 160px;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+    color: #0d0d0d;
+    font-size: 20px;
+    font-weight: 750;
+    transition: box-shadow 0.2s,
+        color;
+}
+
+.add-button:hover {
+    box-shadow: 0px 0px 10px #ffbf00;
+}
+
+.add-button:active {
+    box-shadow: 0px 0px 16px #ffbf00;
+    color: #ffbf00;
+}
+
+.drinks-info {
+    height: 40px;
+    width: 40px;
+    outline: none;
+    border: none;
+    background-color: #f5f2eb;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 750;
+    transition: box-shadow 0.2s,
+        color;
+}
+
+.drinks-info:hover {
+    box-shadow: 0px 0px 10px #ffbf00;
+}
+
+.drinks-info:active {
+    box-shadow: 0px 0px 16px #ffbf00;
+    color: #ffbf00;
+}
+
+.add-button-drinks {
+    background-color: #f5f2eb;
+    width: 140px;
+    height: 40px;
+    margin-left: 60px;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+    color: #0d0d0d;
+    font-size: 20px;
+    font-weight: 750;
+    transition: box-shadow 0.2s,
+        color;
+}
+
+.add-button-drinks:hover {
+    box-shadow: 0px 0px 10px #ffbf00;
+}
+
+.add-button-drinks:active {
+    box-shadow: 0px 0px 16px #ffbf00;
+    color: #ffbf00;
+}
+
+
+.food-image {
+    width: 480px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 30px;
+    object-position: center;
+
+}
+
+.drinks-image {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 30px;
+    object-position: center;
+
+
+}
+
+@media (max-width: 600px) {
+    .nav-search {
+        display: none;
+    }
+}
